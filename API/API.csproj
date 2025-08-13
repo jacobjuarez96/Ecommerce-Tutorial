@@ -1,0 +1,33 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+<!-- Notes -->
+
+<!--Any packages we add gets added to this file-->
+
+<!-- nullable enabled is a flag we have for string?
+so that if i remove the'?' and makes the string is not optional
+then this flag prevents us from creating properties that we don'that
+know if it should be null or not.
+
+int -> value type - cannot be null;needs a value
+string -> reference type - can be null -->
+
+<!--                                  -->
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="9.0.8" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Sqlite" Version="9.0.8" />
+  </ItemGroup>
+
+<!-- 
+  <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="9.0.8" />
+  </ItemGroup> -->
+
+</Project>
